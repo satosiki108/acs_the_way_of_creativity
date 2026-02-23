@@ -1,0 +1,350 @@
+<Stories><List>
+	<Story Name="QZ_XG_RW_JN"  Parent="BaseFillingStory">
+		<DisplayName>ทักษะฝีมือ</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ\n[color=#FF0000]ไม่แนะนำให้แก้ไข เพราะจะทำให้ความสนุกของเกมลดลง โปรดระมัดระวัง![/color]</Desc>
+		<Selections>
+			<li>
+				<Display>ยังไม่เปิดใช้งาน</Display>
+				<Tip>หากต้องการสอบถามข้อมูลเพิ่มเติม โปรดติดต่อ 598847771@qq.com</Tip>
+				<OKResult>
+					me:AddSkillLevelAddion("Medicine",1);
+					me:TriggerStory("QZ_XG_RW_JN")
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_XX"  Parent="BaseFillingStory">
+		<DisplayName>ข้อมูลพื้นฐานตัวละคร</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ\n[color=#FF0000]ไม่แนะนำให้แก้ไข เพราะจะทำให้ความสนุกของเกมลดลง โปรดระมัดระวัง![/color]</Desc>
+		<Selections>
+			<li>
+				<Display>เพิ่มค่าความหยั่งรู้ </Display>
+				<Tip>เพิ่ม 10,000 แต้ม</Tip>
+				<OKResult>
+					me:AddTreeExp(10000);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มค่าความหยั่งรู้</Display>
+				<Tip>เพิ่ม 1,000,000 แต้ม</Tip>
+				<OKResult>
+					me:AddTreeExp(1000000);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มแต้มบุญ </Display>
+				<Tip>บุญ +10 (ลดค่าบาป)</Tip>
+				<OKResult>
+					me:AddPenalty(-10);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มทัณฑ์สวรรค์ </Display>
+				<Tip>บาป +10</Tip>
+				<OKResult>
+					me:AddPenalty(10);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult></li>
+			<li>
+				<Display>เพิ่มแต้มเมล็ดเต๋า</Display>
+				<Tip>เมล็ดเต๋า +100</Tip>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg("เพิ่มแต้มเมล็ดเต๋าของ [NAME] เพิ่มขึ้น 100 แต้ม");
+					me:ModifierProperty("AbilityLvAddV",100);
+					me:TriggerStory("QZ_XG_RW_SX");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>ลดแต้มเมล็ดเต๋า</Display>
+				<Tip>เมล็ดเต๋า -100</Tip>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg("ลดแต้มเมล็ดเต๋าของ [NAME] ลดลง 100 แต้ม");
+					me:ModifierProperty("AbilityLvAddV",-100);
+					me:TriggerStory("QZ_XG_RW_SX");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มอายุขัยสูงสุด</Display>
+				<Tip>อายุขัย +1000 ปี</Tip>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg("อายุขัยของ [NAME] เพิ่มขึ้น 1000 ปี");
+					me:ModifierProperty("MaxAge",1000);
+					me:TriggerStory("QZ_XG_RW_SX");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>ลดอายุขัยสูงสุด</Display>
+				<Tip>อายุขัย -100 ปี</Tip>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg("อายุขัยของ [NAME] ลดลง 100 ปี");
+					me:ModifierProperty("MaxAge",-100);
+					me:TriggerStory("QZ_XG_RW_SX");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_SX"  Parent="BaseFillingStory">
+		<DisplayName>วิถีเทพ (Divine Practice)</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ\n[color=#FF0000]เฉพาะผู้ฝึกวิถีเทพเท่านั้น![/color]</Desc>
+		<Selections>
+			<li>
+				<Display>เพิ่มค่าศรัทธา</Display>
+				<Tip>+5000 แต้มศรัทธา</Tip>
+				<OKResult>
+					me:AddFaith(5000);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มค่าศรัทธามหาศาล</Display>
+				<Tip>+100,000 แต้มศรัทธา</Tip>
+				<OKResult>
+					me:AddFaith(100000);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มจำนวนสาวก</Display>
+				<Tip>+1000 คน</Tip>
+				<OKResult>
+					me:AddGodPopulation(1000);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>ลดจำนวนสาวก</Display>
+				<Tip>-1000 คน</Tip>
+				<OKResult>
+					me:AddGodPopulation(-1000);
+					me:TriggerStory("QZ_XG_RW_SX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เพิ่มค่าความเป็นเทพ (Godhood)</Display>
+				<Tip>+10 แต้ม</Tip>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg("ความเป็นเทพของ [NAME] เพิ่มขึ้น 10 แต้ม");
+					me:ModifierProperty("GodPractice_GodPowerAddV",10);
+					me:TriggerStory("QZ_XG_RW_SX");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>ลดค่าความเป็นเทพ (Godhood)</Display>
+				<Tip>-10 แต้ม</Tip>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg("ความเป็นเทพของ [NAME] ลดลง 10 แต้ม");
+					me:ModifierProperty("GodPractice_GodPowerAddV",-10);
+					me:TriggerStory("QZ_XG_RW_SX");
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH"  Parent="BaseFillingStory">
+		<DisplayName>แก่นพลังงาน (Essence)</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ\n[color=#FF0000]เฉพาะผู้ฝึกกายา (Body Cultivator) เท่านั้น![/color]</Desc>
+		<Selections>
+				<li>
+				<Display>เบญจธาตุ (หลังกำเนิด)</Display>
+				<Tip>แก่นธาตุพื้นฐาน: ทอง, พฤกษา, วารี, เพลิง, ปฐพี</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_HT");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เบญจธาตุ (ลี้ลับ)</Display>
+				<Tip>แก่นธาตุบริสุทธิ์ระดับสูง (ทองลี้ลับ, พฤกษาลี้ลับ ฯลฯ)</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_XT");
+				</OKResult>
+			</li>
+			<li>
+				<Display>แก่นแท้ฟ้าดิน</Display>
+				<Tip>แก่นอนัตตา, แก่นฟ้าดารา, แก่นทัณฑ์สวรรค์, ไขกระดูกเซียน/เทพ</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_TD");
+				</OKResult>
+			</li>
+			<li>
+				<Display>แก่นสุริยันจันทรา</Display>
+				<Tip>พลังจากดวงดาว: แก่นตะวัน, แก่นจันทรา, แสงสุริยัน, แสงจันทรา</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_RY");
+				</OKResult>
+			</li>
+			<li>
+				<Display>แก่นสี่ฤดูกาล</Display>
+				<Tip>แก่นต้นกล้า, แก่นผลิดอก, แก่นร่วงโรย, แก่นพลิกผัน และแก่นนิรันดร์</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_SJ");
+				</OKResult>
+			</li>
+			<li>
+				<Display>แก่นอสูรโบราณ</Display>
+				<Tip>แก่นโลหิต/กระดูกอสูรโบราณ, แก่นมังกรวารี, แก่นหงส์เพลิง, แก่นมังกรเทียน</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_YS");
+				</OKResult>
+			</li>
+			<li>
+				<Display>แก่นเป็นตาย</Display>
+				<Tip>แก่นชีวิตบริสุทธิ์, แก่นเนื้อแท้แห่งชีวิต, แก่นชะตาชีวิต, แก่นผีร้าย, แก่นมลทิน</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_SS");
+				</OKResult>
+			</li>
+			<li>
+				<Display>แก่นแท้มหาจักรวาล</Display>
+				<Tip>แก่นพลังระดับสูงสุด (แก่นจักรวาล, แก่นต้นกำเนิด, แก่นหยินหยาง ฯลฯ)</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH_DY");
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+<Story Name="QZ_XG_RW_JH_HT"  Parent="BaseFillingStory">
+		<DisplayName>เบญจธาตุ (หลังกำเนิด)</DisplayName>
+		<Desc>แก่นธาตุพื้นฐานสำหรับขัดเกลาร่างกาย</Desc>
+		<Selections>
+			<li><Display>แก่นทอง</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Jin",100); me:TriggerStory("QZ_XG_RW_JH_HT"); ]]></OKResult></li>
+			<li><Display>แก่นพฤกษา</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Mu",100); me:TriggerStory("QZ_XG_RW_JH_HT"); ]]></OKResult></li>
+			<li><Display>แก่นวารี</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Shui",100); me:TriggerStory("QZ_XG_RW_JH_HT"); ]]></OKResult></li>
+			<li><Display>แก่นเพลิง</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Huo",100); me:TriggerStory("QZ_XG_RW_JH_HT"); ]]></OKResult></li>
+			<li><Display>แก่นปฐพี</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Tu",100); me:TriggerStory("QZ_XG_RW_JH_HT"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_XT"  Parent="BaseFillingStory">
+		<DisplayName>เบญจธาตุ (ลี้ลับ)</DisplayName>
+		<Desc>แก่นธาตุบริสุทธิ์ระดับสูง</Desc>
+		<Selections>
+			<li><Display>แก่นทองลี้ลับ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_EXJin",10); me:TriggerStory("QZ_XG_RW_JH_XT"); ]]></OKResult></li>
+			<li><Display>แก่นพฤกษาลี้ลับ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_EXMu",10); me:TriggerStory("QZ_XG_RW_JH_XT"); ]]></OKResult></li>
+			<li><Display>แก่นวารีลี้ลับ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_EXShui",10); me:TriggerStory("QZ_XG_RW_JH_XT"); ]]></OKResult></li>
+			<li><Display>แก่นเพลิงลี้ลับ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_EXHuo",10); me:TriggerStory("QZ_XG_RW_JH_XT"); ]]></OKResult></li>
+			<li><Display>แก่นปฐพีลี้ลับ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_EXTu",10); me:TriggerStory("QZ_XG_RW_JH_XT"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_TD"  Parent="BaseFillingStory">
+		<DisplayName>แก่นแท้ฟ้าดิน</DisplayName>
+		<Desc>แก่นพลังงานลึกลับจากห้วงจักรวาล</Desc>
+		<Selections>
+			<li><Display>แก่นอนัตตา</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_TaiXu",10); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>แก่นฟ้าดารา</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XuanTian",10); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>แก่นทัณฑ์สวรรค์</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_JieMie",10); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>แก่นไร้รูป</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_WuXing",10); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>แก่นมงคล</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_FengShuiLing",100); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>แก่นอัปมงคล</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_FengShuiSha",100); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>แก่นอมตะ</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XianDaoJingHua",100); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>ไขกระดูกเซียน</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XianSui",1); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>ไขกระดูกเทพ</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_ShenSui",1); me:TriggerStory("QZ_XG_RW_JH_TD"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_RY"  Parent="BaseFillingStory">
+		<DisplayName>แก่นสุริยันจันทรา</DisplayName>
+		<Desc>พลังงานจากดวงดาวบนฟากฟ้า</Desc>
+		<Selections>
+			<li><Display>แก่นตะวัน</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_TaiYang",100); me:TriggerStory("QZ_XG_RW_JH_RY"); ]]></OKResult></li>
+			<li><Display>แก่นจันทรา</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_TaiYin",100); me:TriggerStory("QZ_XG_RW_JH_RY"); ]]></OKResult></li>
+			<li><Display>แก่นแสงสุริยัน</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_JiuYang",10); me:TriggerStory("QZ_XG_RW_JH_RY"); ]]></OKResult></li>
+			<li><Display>แก่นแสงจันทรา</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XuanYue",10); me:TriggerStory("QZ_XG_RW_JH_RY"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_SJ"  Parent="BaseFillingStory">
+		<DisplayName>แก่นสี่ฤดูกาล</DisplayName>
+		<Desc>พลังงานแห่งการหมุนเวียนของฤดูกาล</Desc>
+		<Selections>
+			<li><Display>แก่นต้นกล้า</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Chun",10); me:TriggerStory("QZ_XG_RW_JH_SJ"); ]]></OKResult></li>
+			<li><Display>แก่นผลิดอก</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Xia",10); me:TriggerStory("QZ_XG_RW_JH_SJ"); ]]></OKResult></li>
+			<li><Display>แก่นร่วงโรย</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Qiu",10); me:TriggerStory("QZ_XG_RW_JH_SJ"); ]]></OKResult></li>
+			<li><Display>แก่นพลิกผัน</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Dong",10); me:TriggerStory("QZ_XG_RW_JH_SJ"); ]]></OKResult></li>
+			<li><Display>แก่นนิรันดร์</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_YongYe",10); me:TriggerStory("QZ_XG_RW_JH_SJ"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_YS"  Parent="BaseFillingStory">
+		<DisplayName>แก่นอสูรโบราณ</DisplayName>
+		<Desc>พลังงานจากกายาอสูรบรรพกาล</Desc>
+		<Selections>
+			<li><Display>แก่นอสูรร้าย</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_DaYaoYuanJing",10); me:TriggerStory("QZ_XG_RW_JH_YS"); ]]></OKResult></li>
+			<li><Display>แก่นโลหิตอสูรโบราณ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_GuShouJingXue",10); me:TriggerStory("QZ_XG_RW_JH_YS"); ]]></OKResult></li>
+			<li><Display>แก่นกระดูกอสูรโบราณ</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_GuShouGuFen",10); me:TriggerStory("QZ_XG_RW_JH_YS"); ]]></OKResult></li>
+			<li><Display>แก่นมังกรวารี</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_JiaoLongYuanJing",1); me:TriggerStory("QZ_XG_RW_JH_YS"); ]]></OKResult></li>
+			<li><Display>แก่นหงส์เพลิง</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XiongFengYuanJing",1); me:TriggerStory("QZ_XG_RW_JH_YS"); ]]></OKResult></li>
+			<li><Display>แก่นมังกรเทียน</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_ZhuLongYuanJing",1); me:TriggerStory("QZ_XG_RW_JH_YS"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_SS"  Parent="BaseFillingStory">
+		<DisplayName>แก่นเป็นตาย</DisplayName>
+		<Desc>พลังงานแห่งวัฏจักรชีวิตและการดับสูญ</Desc>
+		<Selections>
+			<li><Display>แก่นชีวิตบริสุทธิ์</Display><Tip>+100</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_ShengMingLv1",100); me:TriggerStory("QZ_XG_RW_JH_SS"); ]]></OKResult></li>
+			<li><Display>แก่นเนื้อแท้แห่งชีวิต</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_ShengMingLv2",10); me:TriggerStory("QZ_XG_RW_JH_SS"); ]]></OKResult></li>
+			<li><Display>แก่นชะตาชีวิต</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_ShengMingLv3",1); me:TriggerStory("QZ_XG_RW_JH_SS"); ]]></OKResult></li>
+			<li><Display>แก่นผีร้าย</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_SiWang",10); me:TriggerStory("QZ_XG_RW_JH_SS"); ]]></OKResult></li>
+			<li><Display>แก่นมลทิน</Display><Tip>+10</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_WuHui",10); me:TriggerStory("QZ_XG_RW_JH_SS"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+	<Story Name="QZ_XG_RW_JH_DY"  Parent="BaseFillingStory">
+		<DisplayName>แก่นแท้มหาจักรวาล</DisplayName>
+		<Desc>แก่นพลังงานระดับสูงสุดที่หาได้ยากยิ่ง</Desc>
+		<Selections>
+			<li><Display>แก่นจักรวาล</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_BaBao",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นต้นกำเนิด</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_WanDao",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นหยินหยาง</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_QiQing",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นมิติและเวลา</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_ZhouTian",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นเริ่มต้นและจุดจบ</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XuanYang",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นชีวิตและความตาย</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_Jian",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นแห่งความเจริญ</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_LingYu",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นแห่งโมฆะ</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_WanGu",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นแห่งสันโดษ</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XuanCi",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นแห่งการลบล้าง</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_QiSha",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>แก่นแห่งชะตากรรม</Display><Tip>+1</Tip><OKResult><![CDATA[ me:AddQuenchingItem("Item_BodyPractice_XuanYin",1); me:TriggerStory("QZ_XG_RW_JH_DY"); ]]></OKResult></li>
+			<li><Display>ย้อนกลับ</Display><OKResult>me:TriggerStory("QZ_XG_RW_JH")</OKResult></li>
+		</Selections>
+	</Story>
+</List></Stories>

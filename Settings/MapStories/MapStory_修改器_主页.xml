@@ -1,0 +1,377 @@
+<Stories><List>
+	<Story Name="QZ_XG"  Parent="BaseFillingStory">
+		<DisplayName>เมนูแก้ไข Amazing Cultivation (ไทย)</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ\nแก้นิดพอชื่นใจ แก้พองามพอให้ตัวเบา แก้เมามันส์ระวังพังพินาศ หากไม่คิดจะแก้... ก็รื้อถอนม็อดนี้ทิ้งไปเสีย!</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>จัดการสำนัก</Display>
+				<Tip>ชื่อเสียงสำนัก, ปรับค่าธรรมะ/อธรรม, ปลดล็อกเคล็ดวิชา</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_ZM");
+				</OKResult>
+			</li>
+			<li>
+				<Display>จัดการตัวละคร</Display>
+				<Tip>ค่าความหยั่งรู้, ระดับการฝึกตน, อายุขัย, แต้มบุญ</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW");
+				</OKResult>
+			</li>
+			<li>
+				<Display>เสกไอเทม</Display>
+				<Tip>ยาเม็ด, คัมภีร์วิชา, เสื้อผ้า, ผ้าคลุมและเครื่องประดับ</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_DX");
+				</OKResult>
+			</li>
+			<li>
+				<Display>ออกจากเมนู</Display>
+				<OKResult>
+					<![CDATA[
+					me:AddMsg(XT("ไม่อยากทำอะไรเลยงั้นรบ? งั้นคราวหน้าค่อยมาใหม่ละกันนะเจ้าเซียนขี้เกียจ"));
+					]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="QZ_XG_DX"  Parent="BaseFillingStory">
+		<DisplayName>เมนูเสกไอเทม</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ</Desc>
+		<Selections>
+			<li>
+				<Display>ของใช้ทั่วไป</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_WP")
+				</OKResult>
+			</li>
+			<li>
+				<Display>ยาเม็ดโอสถ</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_DY")
+				</OKResult>
+			</li>
+			<li>
+				<Display>คัมภีร์วิชา</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_MJ")
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="QZ_XG_RW"  Parent="BaseFillingStory">
+		<DisplayName>ปรับแต่งตัวละคร</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ\n[color=#FF0000]คำเตือน: การแก้สถานะตัวละครอาจทำให้ความสนุกลดลง โปรดแก้ด้วยความระมัดระวัง![/color]</Desc>
+		<Selections>
+			<li>
+				<Display>ข้อมูลพื้นฐาน</Display>
+				<Tip>ความเข้าใจ, ขั้นพลัง, อายุขัย, แต้มบุญ</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_XX")
+				</OKResult>
+			</li>
+			<li>
+				<Display>วิถีเทพ (Divine)</Display>
+				<Tip>ค่าศรัทธา, สาวก, ความเป็นเทพ</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_SX")
+				</OKResult>
+			</li>
+			<li>
+				<Display>วิถีกายา (Body)</Display>
+				<Tip>แก่นพลังงาน (สำหรับสายฝึกกายเท่านั้น)</Tip>
+				<OKResult>
+					me:TriggerStory("QZ_XG_RW_JH")
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="QZ_XG_ZM"  Parent="BaseFillingStory">
+		<DisplayName>จัดการสำนัก</DisplayName>
+		<Desc>ก่อนแก้กิเลสหนาดั่งมาร หลังแก้จิตสงบนิ่งดั่งพุทธ</Desc>
+		<Selections>
+			<li>
+				<Display>ปรับชื่อเสียงและค่าความดี/ชั่ว</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult>
+			</li>
+			<li>
+				<Display>ปลดล็อกเคล็ดวิชา</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG_ZM_GF");
+				</OKResult>
+			</li>
+			<li>
+				<Display>กลับหน้าหลัก</Display>
+				<OKResult>
+					me:TriggerStory("QZ_XG")
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="QZ_XG_ZM_SW"  Parent="BaseFillingStory">
+		<DisplayName>ปรับชื่อเสียงและแนวทางสำนัก</DisplayName>
+		<Desc>ท่านสามารถปรับแต่งชื่อเสียงและแนวทางความดี/ความชั่วของสำนักได้ที่นี่</Desc>
+		<Selections>
+			<li><Display>เพิ่มชื่อเสียง </Display><Tip>+100</Tip><OKResult>
+					SchoolMgr.BaseScore = SchoolMgr.BaseScore + 100;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>เพิ่มชื่อเสียง </Display><Tip>+1000</Tip><OKResult>
+					SchoolMgr.BaseScore = SchoolMgr.BaseScore + 1000;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>ลดชื่อเสียง </Display><Tip>-1000</Tip><OKResult>
+					SchoolMgr.BaseScore = SchoolMgr.BaseScore - 1000;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>เพิ่มค่าความดี</Display><Tip>+100</Tip><OKResult>
+					SchoolMgr.GoodScore = SchoolMgr.GoodScore + 100;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>ลดค่าความดี</Display><Tip>-100</Tip><OKResult>
+					SchoolMgr.GoodScore = SchoolMgr.GoodScore - 100;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>เพิ่มค่าความดี</Display><Tip>+1000</Tip><OKResult>
+					SchoolMgr.GoodScore = SchoolMgr.GoodScore + 1000;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>ลดค่าความดี</Display><Tip>-1000</Tip><OKResult>
+					SchoolMgr.GoodScore = SchoolMgr.GoodScore - 1000;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>เพิ่มค่าความชั่ว</Display><Tip>+100</Tip><OKResult>
+					SchoolMgr.BadScore = SchoolMgr.BadScore + 100;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>ลดค่าความชั่ว</Display><Tip>-100</Tip><OKResult>
+					SchoolMgr.BadScore = SchoolMgr.BadScore - 100;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>เพิ่มค่าความชั่ว</Display><Tip>+1000</Tip><OKResult>
+					SchoolMgr.BadScore = SchoolMgr.BadScore + 1000;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>ลดค่าตวามชั่ว</Display><Tip>-1000</Tip><OKResult>
+					SchoolMgr.BadScore = SchoolMgr.BadScore - 1000;
+					me:TriggerStory("QZ_XG_ZM_SW");
+				</OKResult></li>
+
+			<li><Display>ย้อนกลับ</Display><OKResult>
+					me:TriggerStory("QZ_XG_ZM")
+				</OKResult></li>
+		</Selections>
+	</Story>
+
+	<Story Name="QZ_XG_ZM_GF"  Parent="BaseFillingStory">
+		<DisplayName>เมนูปลดล็อกเคล็ดวิชา</DisplayName>
+		<Desc>ปลดล็อกวิชาหลักทั้งหมดที่มีอยู่ในคลังข้อมูล</Desc>
+		<Selections>
+			<li><Display>ปลดล็อกวิชาดั้งเดิม (Original)</Display><OKResult>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>ย้อนกลับ</Display><OKResult>
+					me:TriggerStory("QZ_XG_ZM")
+				</OKResult></li>
+		</Selections>
+	</Story>
+
+	<Story Name="QZ_XG_ZM_GF_YB"  Parent="BaseFillingStory">
+		<DisplayName>ปลดล็อกวิชาดั้งเดิม</DisplayName>
+		<Desc>ใช้เพื่อปลดล็อกเคล็ดวิชาพื้นฐานทั้งหมดของระบบ</Desc>
+		<Selections>
+			<li>
+				<Display>ปลดล็อกทั้งหมดทันที</Display>
+				<OKResult>
+					me:UnLockGong("Gong_1_Shui");
+					me:UnLockGong("Gong_8_Jin");
+					me:UnLockGong("Gong_9_Mu");
+					me:UnLockGong("Gong_10_Huo");
+					me:UnLockGong("Gong_11_Tu");
+					me:UnLockGong("Gong_2_Mu");
+					me:UnLockGong("Gong_3_Jin");
+					me:UnLockGong("Gong_4_None");
+					me:UnLockGong("Gong_5_Tu");
+					me:UnLockGong("Gong_6_Huo");
+					me:UnLockGong("Gong_7_Huo");
+					me:UnLockGong("Gong_12_None");
+					me:UnLockGong("God_Gong_1");
+					me:UnLockGong("God_Gong_2");
+					me:UnLockGong("God_Gong_3");
+					me:UnLockGong("Body_Gong_1");
+					me:UnLockGong("Body_Gong_2");
+					me:UnLockGong("Body_Gong_3");
+					me:UnLockGong("Body_Gong_5");
+					me:AddMsg("ปลดล็อกเคล็ดวิชาทั้งหมดเรียบร้อยแล้ว");
+					me:TriggerStory("QZ_XG_ZM_GF");
+				</OKResult>
+			</li>
+
+			<li><Display>วิชาบ่มเพาะสิบหกก้าวสู่เซียน</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_1_Shui");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะกระบี่ทองคำตัดดารา</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_8_Jin");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะหกวิถีกำเนิดใหม่</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_9_Mu");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะสุริยันเที่ยงแท้</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_10_Huo");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะกลั่นทานตะวัน</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_11_Tu");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะหมื่นรังสรรค์สรรพวุธ</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_2_Mu");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะเจ็ดวิถีกระบี่สังหาร</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_3_Jin");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะหยกอมตะไร้มลทิน</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_4_None");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะปราณดึงสวรรค์</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_5_Tu");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะเทพโอสถปฐมกาล</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_6_Huo");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะจิตสะบั้นใจ</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_7_Huo");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>วิชาบ่มเพาะอักขระบรรพกาล</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Gong_12_None");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>เทพวิชาอัสนีบาตเก้าสวรรค์</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("God_Gong_1");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>เทพวิชาวิถีฟ้าแปดสวรรค์</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("God_Gong_2");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>เทพวิชาสิบมหานรก</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("God_Gong_3");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>กายาปฐมภพรวมหนึ่ง</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Body_Gong_1");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>กายาทองคำทลายฟ้า</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Body_Gong_2");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>กายาเทพอสูรปฐมกาล</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Body_Gong_3");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>กายาสวรรค์ร่วงหล่น</Display><OKResult><![CDATA[
+					me:AddMsg("ปลดล็อกวิชานี้เรียบร้อยแล้ว");
+					me:UnLockGong("Body_Gong_5");
+					]]>
+					me:TriggerStory("QZ_XG_ZM_GF_YB");
+				</OKResult></li>
+
+			<li><Display>ย้อนกลับ</Display><OKResult>
+					me:TriggerStory("QZ_XG_ZM_GF")
+				</OKResult></li>
+		</Selections>
+	</Story>
+</List></Stories>
